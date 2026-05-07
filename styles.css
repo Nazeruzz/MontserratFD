@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #0f0f0f;
+    color: #ffffff;
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ff4d6d;
+}
+
+header {
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+header h1 {
+    font-size: 4rem;
+    font-weight: 800;
+}
+
+header h2 {
+    color: #ff4d6d;
+}
+
+header p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+
+.characters p {
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+
+.display-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.display-grid h3 {
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+.body-text {
+    max-width: 600px;
+    margin: auto;
+}
+
+.body-text p {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.light {
+    font-weight: 300;
+}
+
+.regular {
+    font-weight: 400;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.micro-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #ff4d6d;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+}
